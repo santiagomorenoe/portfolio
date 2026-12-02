@@ -11,6 +11,13 @@ import { Docker } from "@/components/ui/svgs/docker";
 import { Kubernetes } from "@/components/ui/svgs/kubernetes";
 import { Java } from "@/components/ui/svgs/java";
 import { Csharp } from "@/components/ui/svgs/csharp";
+import type { ReactNode } from "react";
+
+type HackathonLink = {
+  href: string;
+  icon: ReactNode;
+  title: string;
+};
 
 export const DATA = {
   name: "Santiago Moreno Estrada.",
@@ -326,7 +333,7 @@ export const DATA = {
       image:
         "/sapps.png",
       mlh: "https://s3.amazonaws.com/logged-assets/trust-badge/2019/mlh-trust-badge-2019-white.svg",
-      links: [],
+      links: [] as HackathonLink[],
     }
   ],
 } as const;
