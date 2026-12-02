@@ -187,7 +187,7 @@ export const DATA = {
       image: "",
       video: "/projects/lattiz.mp4",
     },
-        {
+    {
       title: "Dental Clinic Mobile App",
       href: "https://lattiz.app/",
       dates: "",
@@ -262,6 +262,32 @@ export const DATA = {
       ],
       image: "/projects/dental.avif",
       video: "",
+    },
+        {
+      title: "Macbook PRO M3 3D Website",
+      href: "https://macbook-animated-website-santimoren.vercel.app/",
+      dates: "",
+      active: true,
+      description:
+        "I developed a 3D website for the Macbook PRO M3. The website is fully responsive and has a 3D model of the Macbook that can be rotated and zoomed in/out, and has the same animations and transitions as the original website.",
+      technologies: [
+        "JavaScript (ES6+)",
+        "Vite",
+        "React.js",
+        "TailwindCSS",
+        "Three.js",
+        "React Fiber",
+        "GSAP",
+      ],
+      links: [
+        {
+          type: "Website",
+          href: "https://macbook-animated-website-santimoren.vercel.app/",
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
+      image: "",
+      video: "/projects/macpro.mp4",
     },
     {
       title: "Component Library with Telemetry & Dashboard",
