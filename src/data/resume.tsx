@@ -30,7 +30,7 @@ export const DATA = {
   summary:
     "I build and scale [SaaS (web & mobile) apps, agentic & RAG AI systems]() built for high-growth environments. My track record includes [leading small, goal-oriented teams of engineers](), [scaling a multi-tenant platform to 90+ clients](), and [delivering mobile experiences for 189K+ monthly active users](). I thrive on turning messy business requirements into scalable architecture, mentoring engineers from zero to one, and competing in hackathons like [NASA Space Apps]() (delivering 97% ML model accuracy).",
 
-  avatarUrl: "/me.jpg",
+  avatarUrl: "/meee.jpg",
   skills: [
     { name: "React", icon: ReactLight },
     { name: "Next.js", icon: NextjsIconDark },
@@ -211,7 +211,7 @@ export const DATA = {
           icon: <Icons.github className="size-3" />,
         },
       ],
-      image: "/projects/dentalapp.jpg",
+      image: "/projects/dentapp.jpg",
       video: "",
     },
     {
