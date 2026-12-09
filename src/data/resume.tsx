@@ -10,7 +10,11 @@ import { Postgresql } from "@/components/ui/svgs/postgresql";
 import { Docker } from "@/components/ui/svgs/docker";
 import { Kubernetes } from "@/components/ui/svgs/kubernetes";
 import { Java } from "@/components/ui/svgs/java";
-import { Csharp } from "@/components/ui/svgs/csharp";
+import GCP from "@/components/ui/svgs/gcp";
+import AWS from "@/components/ui/svgs/aws";
+import Javascript from "@/components/ui/svgs/javascript";
+import Redis from "@/components/ui/svgs/redis";
+
 import type { ReactNode } from "react";
 
 type HackathonLink = {
@@ -34,15 +38,18 @@ export const DATA = {
   skills: [
     { name: "React", icon: ReactLight },
     { name: "Next.js", icon: NextjsIconDark },
-    { name: "Typescript", icon: Typescript },
+    { name: "TypeScript", icon: Typescript },
     { name: "Node.js", icon: Nodejs },
     { name: "Python", icon: Python },
     { name: "Go", icon: Golang },
     { name: "Postgres", icon: Postgresql },
+    { name: "JavaScript", icon: Javascript },
+    { name: "Redis", icon: Redis },
     { name: "Docker", icon: Docker },
     { name: "Kubernetes", icon: Kubernetes },
     { name: "Java", icon: Java },
-    { name: "C++", icon: Csharp },
+    { name: "Amazon Web Services (AWS)", icon: AWS },
+    { name: "Google Cloud Platform (GCP)", icon: GCP },
   ],
   navbar: [
     { href: "/", icon: HomeIcon, label: "Home" },
@@ -172,8 +179,7 @@ export const DATA = {
         "Docker",
         "Cloudflare",
         "Stripe",
-        "Redis",
-        "NestJS",
+        "Redis", ,
         "Google Cloud Platform",
         "Vercel"
       ],
@@ -186,6 +192,57 @@ export const DATA = {
       ],
       image: "",
       video: "/projects/lattiz.mp4",
+    },
+    {
+      title: "Macbook PRO M3 3D Website",
+      href: "https://macbook-animated-website-santimoren.vercel.app/",
+      dates: "",
+      active: true,
+      description:
+        "I developed a 3D website for the Macbook PRO M4. The website is fully responsive and has a 3D model of the Macbook that can be rotated and zoomed in/out, and has the same animations and transitions as the original website.",
+      technologies: [
+        "JavaScript (ES6+)",
+        "Vite",
+        "React.js",
+        "TailwindCSS",
+        "Three.js",
+        "React Fiber",
+        "GSAP",
+      ],
+      links: [
+        {
+          type: "Website",
+          href: "https://macbook-animated-website-santimoren.vercel.app/",
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
+      image: "",
+      video: "/projects/macpro.mp4",
+    },
+    {
+      title: "MoodMeter | Computer Vision Mood Detection",
+      href: "https://macbook-animated-website-santimoren.vercel.app/",
+      dates: "",
+      active: true,
+      description:
+        "I developed a computer vision mood detection system that uses a webcam to detect the user's mood based on their facial expressions. The system uses a pre-trained model to classify the user's mood into one of several categories, such as happy, sad, angry, or neutral. The system then displays the detected mood on the screen in real-time.",
+      technologies: [
+        "Python",
+        "DeepFace",
+        "TensorFlow",
+        "FastAPI",
+        "Keras",
+        "OpenCV (CV2)",
+      ],
+      links: [
+        {
+          type: "GitHub",
+          href: "https://github.com/santiagomorenoe/AI-powered-facial-expression-decoder",
+          icon: <Icons.github className="size-3" />,
+        },
+      ],
+      image: "",
+      video: "/projects/moodmeter.mp4",
     },
     {
       title: "Dental Clinic Mobile App",
@@ -262,32 +319,6 @@ export const DATA = {
       ],
       image: "/projects/dental.avif",
       video: "",
-    },
-        {
-      title: "Macbook PRO M3 3D Website",
-      href: "https://macbook-animated-website-santimoren.vercel.app/",
-      dates: "",
-      active: true,
-      description:
-        "I developed a 3D website for the Macbook PRO M3. The website is fully responsive and has a 3D model of the Macbook that can be rotated and zoomed in/out, and has the same animations and transitions as the original website.",
-      technologies: [
-        "JavaScript (ES6+)",
-        "Vite",
-        "React.js",
-        "TailwindCSS",
-        "Three.js",
-        "React Fiber",
-        "GSAP",
-      ],
-      links: [
-        {
-          type: "Website",
-          href: "https://macbook-animated-website-santimoren.vercel.app/",
-          icon: <Icons.globe className="size-3" />,
-        },
-      ],
-      image: "",
-      video: "/projects/macpro.mp4",
     },
     {
       title: "Component Library with Telemetry & Dashboard",

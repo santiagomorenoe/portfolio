@@ -34,7 +34,6 @@ export default function WorkSection() {
     <Accordion
       type="single"
       collapsible
-      defaultValue={DATA.work[0].company}
       className="w-full grid gap-6"
     >
       {DATA.work.map((work) => (
