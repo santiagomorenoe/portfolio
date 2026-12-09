@@ -179,7 +179,7 @@ export const DATA = {
         "Docker",
         "Cloudflare",
         "Stripe",
-        "Redis", ,
+        "Redis",
         "Google Cloud Platform",
         "Vercel"
       ],
